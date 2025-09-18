@@ -19,11 +19,8 @@ export default function Home() {
       capturedImage: image || null 
     });
     
-    if (allowed) {
-      setTimeout(() => updateGameState({ currentStep: 2 }), 500);
-    } else {
-      setTimeout(() => updateGameState({ currentStep: 1.5 }), 500);
-    }
+    // Always go to location step regardless of camera permission
+    setTimeout(() => updateGameState({ currentStep: 1.5 }), 500);
   };
 
   const handleLocationResult = (allowed: boolean, location?: { latitude: number; longitude: number }) => {

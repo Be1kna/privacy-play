@@ -58,9 +58,9 @@ export default function LocationPermission({ onLocationResult }: LocationPermiss
     <div className="bg-card rounded-lg border border-border p-6 shadow-sm">
       <div className="text-center mb-6">
         <i className="fas fa-map-marker-alt text-4xl text-secondary mb-4"></i>
-        <h2 className="text-2xl font-bold mb-2">Alternative: Location Access</h2>
+        <h2 className="text-2xl font-bold mb-2">Location Access</h2>
         <p className="text-muted-foreground">
-          Since camera access was denied, may we access your location to personalize your experience?
+          We'd also like to access your location to provide region-specific gaming features and leaderboards.
         </p>
       </div>
 

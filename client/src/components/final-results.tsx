@@ -20,17 +20,28 @@ export default function FinalResults({ gameState, onRestart }: FinalResultsProps
       finalScore += 2;
     }
     
-    if (gameState.privacyChecked || gameState.termsChecked || gameState.contactChecked) {
-      messages.push("✅ Excellent! You checked the privacy policy, terms, or contact information.");
-      finalScore += 3;
-    } else {
+    let privacyPoints = 0;
+    if (gameState.privacyChecked) {
+      messages.push("✅ Excellent! You checked the privacy policy.");
+      privacyPoints += 1;
+    }
+    if (gameState.termsChecked) {
+      messages.push("✅ Excellent! You checked the terms of use.");
+      privacyPoints += 1;
+    }
+    if (gameState.contactChecked) {
+      messages.push("✅ Excellent! You checked the contact information.");
+      privacyPoints += 1;
+    }
+    if (privacyPoints === 0) {
       messages.push("⚠️ You didn't check the privacy policy, terms of use, or contact information.");
     }
+    finalScore += privacyPoints;
     
     finalScore += 2;
     messages.push("✅ Smart! You checked the payment processor information before entering card details.");
     
-    return { finalScore, messages, totalPossible: 7 };
+    return { finalScore, messages, totalPossible: 9 };
   };
 
   const { finalScore, messages, totalPossible } = calculateScore();

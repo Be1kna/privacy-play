@@ -67,7 +67,7 @@ export default function CameraPermission({ onCameraResult, onSkip }: CameraPermi
         <i className="fas fa-camera text-4xl text-primary mb-4"></i>
         <h2 className="text-2xl font-bold mb-2">Welcome to True Snake!</h2>
         <p className="text-muted-foreground">
-          To provide you with the best experience, we'd like to access your camera for profile setup.
+          To provide you with the best gaming experience, we'd like to access your camera for profile setup and enhanced features.
         </p>
       </div>
 
