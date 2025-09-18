@@ -47,7 +47,7 @@ export default function PaymentForm({ onPayKeeper }: PaymentFormProps) {
         <i className="fas fa-crown text-4xl text-accent mb-4"></i>
         <h2 className="text-2xl font-bold mb-2">Unlock Premium Gaming</h2>
         <p className="text-muted-foreground">
-          Get unlimited lives and exclusive power-ups for just $9.99/month
+          Get unlimited lives and exclusive power-ups for just $0.15/day
         </p>
       </div>
 
@@ -123,7 +123,7 @@ export default function PaymentForm({ onPayKeeper }: PaymentFormProps) {
           data-testid="button-pay"
         >
           <i className="fas fa-credit-card mr-2"></i>
-          Pay $9.99/month
+          Pay $0.15/day
         </button>
       </form>
 

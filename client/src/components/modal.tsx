@@ -34,11 +34,11 @@ export default function Modal({ isOpen, onClose, title, children }: ModalProps) 
 export function PrivacyPolicyContent() {
   return (
     <>
-      <p>This is an educational cybersecurity training application.</p>
-      <p><strong>Data Collection:</strong> No personal information, camera data, location data, or payment information is permanently stored.</p>
-      <p><strong>Temporary Storage:</strong> Camera images and location data are stored temporarily in your browser's memory for educational purposes only.</p>
-      <p><strong>Purpose:</strong> All interactions are designed to teach cybersecurity awareness and safe online practices.</p>
-      <p><strong>Security:</strong> This application is for educational demonstration only. No real payments are processed.</p>
+      <p>True Snake is a premium gaming platform offering classic Snake gameplay with modern features.</p>
+      <p><strong>Data Collection:</strong> We collect minimal data necessary to provide our gaming services. Camera and location data are used for enhanced gameplay features.</p>
+      <p><strong>Storage:</strong> Game data and preferences are stored securely to enhance your gaming experience.</p>
+      <p><strong>Purpose:</strong> All data collection is designed to provide personalized gaming experiences and improve our services.</p>
+      <p><strong>Payments:</strong> We use secure payment processing for premium features and subscriptions.</p>
     </>
   );
 }
@@ -46,11 +46,11 @@ export function PrivacyPolicyContent() {
 export function TermsOfUseContent() {
   return (
     <>
-      <p><strong>Educational Purpose:</strong> This application is designed solely for cybersecurity education and awareness training.</p>
-      <p><strong>No Real Transactions:</strong> No actual payments are processed. All payment forms are for educational demonstration only.</p>
-      <p><strong>Data Safety:</strong> No personal, financial, or biometric data is transmitted or permanently stored.</p>
-      <p><strong>Learning Objectives:</strong> Users will learn about password security, permission awareness, and phishing prevention.</p>
-      <p><strong>Liability:</strong> This is a safe, educational environment with no real security risks.</p>
+      <p><strong>Gaming Service:</strong> True Snake provides premium gaming services including unlimited lives, power-ups, and exclusive content.</p>
+      <p><strong>Payment Terms:</strong> Daily subscriptions are charged at $0.15/day and can be cancelled anytime.</p>
+      <p><strong>Account Security:</strong> Users are responsible for maintaining secure passwords and account information.</p>
+      <p><strong>Game Features:</strong> Premium users gain access to advanced features, customization options, and exclusive gameplay modes.</p>
+      <p><strong>Liability:</strong> True Snake is not responsible for any gaming addiction or time spent playing our games.</p>
     </>
   );
 }
@@ -59,19 +59,19 @@ export function ContactContent() {
   return (
     <>
       <div className="flex items-center space-x-3">
-        <i className="fas fa-envelope text-primary"></i>
-        <span>cybersec.learn@example.com</span>
+        <i className="fas fa-user text-primary"></i>
+        <span>Yuliana V</span>
       </div>
       <div className="flex items-center space-x-3">
-        <i className="fas fa-phone text-primary"></i>
-        <span>+1 (555) 123-4567</span>
+        <i className="fas fa-envelope text-primary"></i>
+        <span>yuliana.pp.ru</span>
       </div>
       <div className="flex items-center space-x-3">
         <i className="fas fa-globe text-primary"></i>
-        <span>www.cyberseclearn.example.com</span>
+        <span>{window.location.href}</span>
       </div>
       <div className="pt-3 border-t border-border">
-        <p className="text-muted-foreground text-xs">Educational project for cybersecurity awareness training</p>
+        <p className="text-muted-foreground text-xs">True Snake - Classic gaming experience</p>
       </div>
     </>
   );

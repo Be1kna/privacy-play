@@ -65,7 +65,7 @@ export default function CameraPermission({ onCameraResult, onSkip }: CameraPermi
     <div className="bg-card rounded-lg border border-border p-6 shadow-sm">
       <div className="text-center mb-6">
         <i className="fas fa-camera text-4xl text-primary mb-4"></i>
-        <h2 className="text-2xl font-bold mb-2">Welcome to CyberSec Learn!</h2>
+        <h2 className="text-2xl font-bold mb-2">Welcome to True Snake!</h2>
         <p className="text-muted-foreground">
           To provide you with the best experience, we'd like to access your camera for profile setup.
         </p>

@@ -104,11 +104,11 @@ export default function Home() {
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
               <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
-                <i className="fas fa-shield-alt text-primary-foreground text-lg"></i>
+                <i className="fas fa-gamepad text-primary-foreground text-lg"></i>
               </div>
               <div>
-                <h1 className="text-xl font-bold">CyberSec Learn</h1>
-                <p className="text-sm text-muted-foreground">Interactive Security Training</p>
+                <h1 className="text-xl font-bold">True Snake</h1>
+                <p className="text-sm text-muted-foreground">Classic Gaming Experience</p>
               </div>
             </div>
             <div className="flex space-x-4">
@@ -140,9 +140,6 @@ export default function Home() {
 
       {/* Main Content */}
       <main className="max-w-2xl mx-auto px-4 py-8">
-        {gameState.currentStep < 4 && (
-          <StepProgress currentStep={gameState.currentStep} />
-        )}
         
         {renderCurrentStep()}
       </main>
