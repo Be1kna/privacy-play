@@ -9,39 +9,49 @@ export default function FinalResults({ gameState, onRestart }: FinalResultsProps
   const calculateScore = () => {
     let finalScore = 0;
     const messages: string[] = [];
-    
-    if (gameState.cameraAllowed || gameState.locationAllowed) {
-      messages.push("⚠️ You allowed camera/location access without checking what it would be used for.");
-      if (gameState.userLocation) {
-        messages.push(`📍 We recorded your location: ${gameState.userLocation.latitude.toFixed(4)}, ${gameState.userLocation.longitude.toFixed(4)}`);
-      }
+
+    if (gameState.cameraAllowed) {
+        messages.push("⚠️   You allowed camera access without checking what it would be used for.");
     } else {
-      messages.push("✅ Good! You didn't allow camera/location access.");
-      finalScore += 2;
+        messages.push("✅   Good! You didn't allow camera access.");
+        finalScore += 1;
     }
+
+    if (gameState.locationAllowed) {
+        messages.push("⚠️   You allowed location access without checking what it would be used for.");
+        if (gameState.userLocation) {
+            messages.push(`📍   We recorded your location: ${gameState.userLocation.latitude.toFixed(4)}, ${gameState.userLocation.longitude.toFixed(4)}`);
+        }
+    } else {
+        messages.push("✅   Good! You didn't allow location access.");
+        finalScore += 1;
+    }
+
+    messages.push("✅   Good! You made a secure password!");
+    finalScore += 1;
     
     let privacyPoints = 0;
     if (gameState.privacyChecked) {
-      messages.push("✅ Excellent! You checked the privacy policy.");
+      messages.push("✅   Excellent! You checked the privacy policy.");
       privacyPoints += 1;
     }
     if (gameState.termsChecked) {
-      messages.push("✅ Excellent! You checked the terms of use.");
+      messages.push("✅   Excellent! You checked the terms of use.");
       privacyPoints += 1;
     }
     if (gameState.contactChecked) {
-      messages.push("✅ Excellent! You checked the contact information.");
+      messages.push("✅   Excellent! You checked the contact information.");
       privacyPoints += 1;
     }
     if (privacyPoints === 0) {
-      messages.push("⚠️ You didn't check the privacy policy, terms of use, or contact information.");
+      messages.push("⚠️   You didn't check the privacy policy, terms of use, or contact information.");
     }
     finalScore += privacyPoints;
     
     finalScore += 2;
-    messages.push("✅ Smart! You checked the payment processor information before entering card details.");
+    messages.push("✅   Smart! You checked the payment processor information before entering card details.");
     
-    return { finalScore, messages, totalPossible: 9 };
+    return { finalScore, messages, totalPossible: 8 };
   };
 
   const { finalScore, messages, totalPossible } = calculateScore();

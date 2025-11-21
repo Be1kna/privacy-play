@@ -60,15 +60,15 @@ export function ContactContent() {
     <>
       <div className="flex items-center space-x-3">
         <i className="fas fa-user text-primary"></i>
-        <span>Yuliana V</span>
+        <span>Fantik</span>
       </div>
       <div className="flex items-center space-x-3">
         <i className="fas fa-envelope text-primary"></i>
-        <span>yuliana.pp.ru</span>
+        <span>yulianav148@edu.sd45.bc.ca</span>
       </div>
       <div className="flex items-center space-x-3">
         <i className="fas fa-globe text-primary"></i>
-        <span>{window.location.href}</span>
+        <span>https://knowledgeflow.org/initiative/unhackathon-2025/</span>
       </div>
       <div className="pt-3 border-t border-border">
         <p className="text-muted-foreground text-xs">True Snake - Classic gaming experience</p>
